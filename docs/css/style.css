@@ -240,17 +240,12 @@ img {
 .section {
   padding-top: 10px;
  border-bottom: 0.25rem solid #fff;
+ padding-bottom: 10px;
 }
 
 .projects p {
   text-indent: 3rem;
   line-height: 1.6;
-}
-
-.projects--cell {
-  display: inherit;
-  flex-direction: column;
-  width: 50vw;
 }
 
 .projects--images {
@@ -262,6 +257,12 @@ img {
 /* .projects--left-side {} */
 
 /* .projects--header {} */
+
+.projects__digit400--container {
+    display: inherit;
+  flex-direction: row;
+  gap: 10px;
+}
 
 .projects__dimwork--container {
   display: inherit;
@@ -279,6 +280,13 @@ img {
       flex-wrap: wrap;
     }
 }
+
+.projects--cell {
+  display: inherit;
+  flex-direction: column;
+  width: 40vw;
+}
+
 
 .projects__artwork--container img {
   width: 100%;
